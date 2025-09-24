@@ -1,0 +1,13 @@
+{
+  "timestamp": "2025-09-24T03:14:18.979601",
+  "total_tests": 1,
+  "passed_tests": 0,
+  "success_rate": 0.0,
+  "results": [
+    {
+      "test": "User Registration",
+      "success": false,
+      "details": "Expected 200, got 502. Response: "
+    }
+  ]
+}
