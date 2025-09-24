@@ -110,8 +110,6 @@ const Globe = () => {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 relative overflow-hidden">
-      {/* Stars background */}
-      <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\"%3E%3Cg fill=\"%23ffffff\" fill-opacity=\"0.1\"%3E%3Ccircle cx=\"100\" cy=\"100\" r=\"1\"/%3E%3Ccircle cx=\"300\" cy=\"200\" r=\"1\"/%3E%3Ccircle cx=\"500\" cy=\"150\" r=\"1\"/%3E%3Ccircle cx=\"700\" cy=\"300\" r=\"1\"/%3E%3Ccircle cx=\"900\" cy=\"250\" r=\"1\"/%3E%3C/g%3E%3C/svg%3E')] opacity-20"></div>
       
       {/* Header */}
       <div className="relative z-10 p-6">
